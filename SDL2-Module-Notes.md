@@ -1,4 +1,5 @@
+Welcome to the Game-Pencil-Engine wiki!
 
-SDL2 is the first module created, so in theory should be filled with less bugs.
-
-More information to follow :-), naturally.
+Official manual stored at:  
+https://docs.gamepencil.net/including-sdl2-module/  
+https://github.com/pawbyte/gpe-docs/blob/main/including-sdl2-module.md
