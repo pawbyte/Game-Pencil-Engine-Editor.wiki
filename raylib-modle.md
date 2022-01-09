@@ -1,3 +1,5 @@
-raylib is the second module.
+Welcome to the Game-Pencil-Engine wiki!
 
-More information to follow, naturally :-)
+Official manual stored at:
+https://docs.gamepencil.net/including-raylib-module/
+https://github.com/pawbyte/including-raylib-module/
